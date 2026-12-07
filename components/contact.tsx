@@ -11,31 +11,31 @@ export function Contact() {
           Open to discussing backend opportunities, collaborations, or just a friendly chat about technology.
         </p>
 
-        <div className="bg-card border border-border rounded-xl p-8 mb-8">
+        <div className="bg-card border border-border rounded-xl p-4 sm:p-8 mb-8">
           <div className="grid sm:grid-cols-2 gap-4">
             <a
               href="mailto:mananbhatia75@gmail.com"
-              className="flex items-center gap-3 p-4 bg-secondary rounded-lg hover:bg-accent transition-colors group"
+              className="flex min-w-0 items-center gap-3 p-4 bg-secondary rounded-lg hover:bg-accent transition-colors group"
             >
-              <div className="p-2 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
+              <div className="shrink-0 p-2 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
                 <Mail className="w-5 h-5 text-primary" />
               </div>
-              <div className="text-left">
+              <div className="min-w-0 text-left">
                 <p className="text-sm text-muted-foreground">Email</p>
-                <p className="text-foreground font-medium text-sm">mananbhatia75@gmail.com</p>
+                <p className="text-foreground font-medium text-sm break-all">mananbhatia75@gmail.com</p>
               </div>
             </a>
 
             <a
               href="tel:+919521625341"
-              className="flex items-center gap-3 p-4 bg-secondary rounded-lg hover:bg-accent transition-colors group"
+              className="flex min-w-0 items-center gap-3 p-4 bg-secondary rounded-lg hover:bg-accent transition-colors group"
             >
-              <div className="p-2 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
+              <div className="shrink-0 p-2 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
                 <Phone className="w-5 h-5 text-primary" />
               </div>
-              <div className="text-left">
+              <div className="min-w-0 text-left">
                 <p className="text-sm text-muted-foreground">Phone</p>
-                <p className="text-foreground font-medium text-sm">+91 9521625341</p>
+                <p className="text-foreground font-medium text-sm break-all">+91 9521625341</p>
               </div>
             </a>
           </div>
