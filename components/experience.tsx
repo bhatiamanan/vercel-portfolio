@@ -7,8 +7,10 @@ const experiences = [
     location: "Mumbai, India",
     period: "Sep 2025 - Present",
     highlights: [
-      "Designed and developed a cash flow management application for small-scale financial operations",
-      "Strengthened OOP skills and industry best practices through mentorship while working with C# and .NET framework",
+      "Owned end-to-end backend features for an NBFC lending platform serving 10+ financial institutions.",
+      "Optimized C#/.NET WPF application startup, reducing login-to-dashboard load time from 5–6 to 1–2 minutes.",
+      "Built and maintained 10+ RBI-compliant financial and regulatory reports for NBFC clients in production.",
+      "Integrated Tally and Odoo via REST APIs with concurrent processing, validation, retries and error checks.",
     ],
   },
   {
@@ -17,11 +19,11 @@ const experiences = [
     location: "Hyderabad, India",
     period: "Dec 2023 - Aug 2025",
     highlights: [
-      "Integrated vector database similarity search to auto-suggest product matches, reducing manual mapping effort",
-      "Led end-to-end development of a critical microservice for automating order processing into ERP systems",
-      "Achieved 25% reduction in manual data entry through ERP integration using Google Cloud Pub/Sub",
-      "Developed fraud detection feature within microservice architecture, reducing operational costs",
-      "Spearheaded automation enabling auto-processing of 20% of non-ERP invoices",
+      "Integrated vector database similarity search to suggest product matches, reducing manual mapping effort.",
+      "Led end-to-end development of a critical microservice to automate order processing into stockists’ ERPs.",
+      "Achieved a 25% reduction in manual data entry through ERP integration using Google Cloud Pub/Sub services.",
+      "Developed a fraud detection feature within a microservice architecture, helping reduce operational costs.",
+      "Automated non-ERP invoice workflows, enabling auto-processing of 20% of invoices and reducing manual work.",
     ],
   },
 ]
