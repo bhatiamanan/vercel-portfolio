@@ -6,21 +6,21 @@ const projects = [
     description:
       "A full-stack application that optimizes contact management with secure authentication. Features include CRUD operations for contacts with JWT-based authorization.",
     tech: ["Node.js", "Express.js", "MongoDB", "REST APIs", "JWT"],
-    github: "#",
+    github: "https://github.com/bhatiamanan/contact-manager-backend",
   },
   {
     title: "Peppy - The Organizer",
     description:
       "A CLI tool that enhances workspace efficiency through streamlined file management. Features tree view visualization and automatic file sorting for intuitive organization.",
     tech: ["JavaScript", "Node.js", "CLI"],
-    github: "#",
+    github: "https://github.com/bhatiamanan/Peppy-TheOrganizer",
   },
   {
     title: "GitCheer",
     description:
       "A Chrome extension connecting GeeksforGeeks with GitHub, automatically pushing completed code challenges to repositories with celebration animations.",
     tech: ["Chrome Extension", "GitHub API", "JavaScript"],
-    github: "#",
+    github: "https://github.com/bhatiamanan",
   },
 ]
 
