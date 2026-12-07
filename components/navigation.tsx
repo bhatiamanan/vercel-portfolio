@@ -8,7 +8,7 @@ const navLinks = [
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#contact", label: "Contact" },
-  { href: "https://drive.google.com/uc?export=download&id=1nS3Ro0xLztHtHxabtT0KhHqKthngoBZJ", label: "Resume", external: true },
+  { href: "https://drive.google.com/uc?export=download&id=1einONk1AXcmA4K-Me93pkvwpRWdyDymL", label: "Resume", external: true },
 ]
 
 export function Navigation() {
